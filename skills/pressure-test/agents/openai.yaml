@@ -1,0 +1,6 @@
+interface:
+  display_name: "Pressure Test"
+  short_description: "Pressure-test ideas with sharp questions"
+  default_prompt: "Use $pressure-test to challenge my plan with multiple-choice options and a free-form answer."
+policy:
+  allow_implicit_invocation: true

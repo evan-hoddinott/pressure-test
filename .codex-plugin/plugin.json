@@ -1,0 +1,36 @@
+{
+  "name": "pressure-test",
+  "version": "1.0.0",
+  "description": "Reusable Codex pressure-testing prompts plus a local clickable browser session script.",
+  "author": {
+    "name": "Evan"
+  },
+  "license": "MIT",
+  "keywords": [
+    "coaching",
+    "critique",
+    "socratic",
+    "interview",
+    "decision-making"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Pressure Test",
+    "shortDescription": "Pressure-test ideas with sharp questions",
+    "longDescription": "Provides a Codex skill for direct Socratic critique, decision pressure, interview-style questioning, and multiple-choice coaching. Includes a bundled local browser session script for clickable questions, one-question-at-a-time navigation, and answer export back to disk.",
+    "developerName": "Evan",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Use $pressure-test to challenge my plan with multiple-choice options and a free-form answer.",
+      "Use $pressure-test to stress-test this idea one pointed question at a time.",
+      "Use $pressure-test to make a clickable local quiz session for these questions."
+    ],
+    "brandColor": "#DC2626",
+    "screenshots": []
+  }
+}
